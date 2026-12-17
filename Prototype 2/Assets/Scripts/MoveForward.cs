@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Food : MonoBehaviour
+public class MoveForward : MonoBehaviour
 {
     public float speed = 40.0f;
 
