@@ -10,7 +10,7 @@ public class PlayerController : MonoBehaviour
     public float speed = 10.0f;
     public float xRange = 10.0f;
 
-    public GameObject projectilePrevab;
+    public GameObject projectilePrefab;
     public InputAction fireAction;
 
     void Start()
@@ -37,7 +37,7 @@ public class PlayerController : MonoBehaviour
 
         if (fireAction.triggered)
         {
-            Debug.Log("FIRED A PIZZA");
+            Instantiate(projectilePrefab, transform.position, projectilePrefab.transform.rotation);
 
         }
 
