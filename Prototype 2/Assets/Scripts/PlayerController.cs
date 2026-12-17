@@ -10,11 +10,13 @@ public class PlayerController : MonoBehaviour
     public float speed = 10.0f;
     public float xRange = 10.0f;
 
-
+    public GameObject projectilePrevab;
+    public InputAction fireAction;
 
     void Start()
     {
         moveAction.Enable();
+        fireAction.Enable();
     }
 
     // Update is called once per frame
